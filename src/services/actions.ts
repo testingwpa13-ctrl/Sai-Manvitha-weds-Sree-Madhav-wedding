@@ -40,7 +40,14 @@ export const submitRSVP = createServerFn({ method: "POST" })
   .validator((data: unknown) => RSVPInputSchema.parse(data))
   .handler(async ({ data }) => {
     try {
-      const record = await createRSVP(data);
+      const normalizedData = {
+        ...data,
+        events:
+          data.response === "attending" && (!data.events || data.events.length === 0)
+            ? ["Muhurtham"]
+            : data.events,
+      };
+      const record = await createRSVP(normalizedData);
       return {
         success: true,
         record,

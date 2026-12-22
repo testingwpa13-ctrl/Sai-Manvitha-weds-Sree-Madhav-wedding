@@ -414,8 +414,6 @@ export function computeRSVPStats(records: RSVPRecord[]): RSVPStats {
   let declining = 0;
   let totalConfirmedAttendees = 0;
   const eventCounts: Record<string, number> = {
-    Cocktail: 0,
-    "Haldi & Pellikoduku": 0,
     Muhurtham: 0,
   };
 

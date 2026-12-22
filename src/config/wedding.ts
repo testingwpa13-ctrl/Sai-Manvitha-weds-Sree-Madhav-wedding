@@ -112,8 +112,6 @@ export const weddingData = {
 /** Navigation anchors */
 export const navSections = [
   { id: "home", label: "Opening" },
-  { id: "sukhmani", label: "Event 2" },
-  { id: "sagan", label: "Event 3" },
   { id: "countdown", label: "Countdown" },
   { id: "cocktail", label: "Event 4" },
   { id: "haldi", label: "Event 5" },

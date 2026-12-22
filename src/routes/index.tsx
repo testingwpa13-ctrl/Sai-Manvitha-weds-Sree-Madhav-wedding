@@ -104,24 +104,7 @@ function Index() {
         {/* 1b. Groom & Bride Details Boxes */}
         <SectionCoupleBoxes />
 
-        {/* 2. Event Videos 2v & 3v */}
-        {weddingData.events.slice(0, 2).map((event) => (
-          <WeddingEventVideoSection
-            key={event.id}
-            id={event.id}
-            videoSrc={event.videoSrc}
-            title={event.title}
-            date={event.date}
-            time={event.time}
-            venueName={event.venueName}
-            venueAddress={event.venueAddress}
-            mapUrl={event.mapUrl}
-            note={event.note}
-            badgeColor={event.badgeColor}
-          />
-        ))}
-
-        {/* 3. Wedding Countdown with Scratch Card & Blast Animation (between 3v and 4v) */}
+        {/* 3. Wedding Countdown with Scratch Card & Blast Animation (before 4v) */}
         <SectionWeddingCountdown />
 
         {/* 4. Event Video 4v */}
